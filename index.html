@@ -68,9 +68,9 @@
     <span class="top__name">Have <em>a nice pizza</em></span>
   </a>
   <nav class="top__nav" aria-label="Sekcje">
+    <a href="#dlaczego">O nas</a>
     <a href="#menu">Menu</a>
     <a href="#zamow">Zamów</a>
-    <a href="#historia">O nas</a>
     <a href="#opinie">Opinie</a>
     <a href="#galeria">Galeria</a>
     <a href="#kontakt">Kontakt</a>
@@ -112,37 +112,6 @@
       <img src="img/lokal-noca.jpg" width="1600" height="899" loading="lazy" alt="Pizzeria Have a nice pizza wieczorem: neon z nazwą nad wejściem, parasole i stoliki przed lokalem">
     </figure>
   </div>
-</section>
-
-<!-- ZAMÓW: pas w ramce z pieczęcią na górnej krawędzi -->
-<section class="band" id="zamow" aria-labelledby="band-h">
-  <div class="band__box" data-reveal>
-    <svg class="band__seal" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="p-band__seal" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
-        <circle cx="100" cy="100" r="97" class="seal__bg"/>
-        <circle cx="100" cy="100" r="88" class="seal__rim"/>
-        <g class="seal__ring"><text class="seal__txt"><textPath href="#p-band__seal">HAVE A NICE PIZZA · BIELANY · WARSZAWA · </textPath></text></g>
-        <use href="#i-pizza" x="70" y="70" width="60" height="60" class="seal__mark"/>
-      </svg>
-    <div class="band__title">
-      <h2 id="band-h">Zamów</h2>
-      <p>pizzę na dziś</p>
-    </div>
-    <div class="band__mid">
-      <p class="band__q">Głodny? Zamów z dostawą albo zadzwoń i odbierz przy Szekspira&nbsp;1.</p>
-      <a class="band__tel" href="tel:+48503166866">503 166 866</a>
-      <p class="band__hours" data-status-text>Codziennie 12:00–22:00</p>
-    </div>
-    <div class="band__btns">
-      <a class="btn btn--tomato" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Pyszne.pl <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn--line" href="https://glovoapp.com/pl/pl/warszawa/have-a-nice-pizza-waw" target="_blank" rel="noopener">Glovo <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- HASŁO: słowa zapalają się po kolei przy przewijaniu -->
-<section class="tagline" aria-label="Nasze hasło">
-  <p class="tagline__txt" data-words>Ciasto lekkie, brzeg chrupiący, ser, który się ciągnie. Smakuj życie z&nbsp;uśmiechem.</p>
 </section>
 
 <!-- MENU: prosta lista, dwie kolumny -->
@@ -213,24 +182,25 @@
 
   <div class="menu__foot">
     <p>Ceny jak w&nbsp;zamówieniach online. Przy ladzie zapytaj o&nbsp;pizzę miesiąca.</p>
-    <a class="btn btn--tomato" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Zamów online</a>
   </div>
 </section>
 
-<!-- HISTORIA -->
-<section class="story" id="historia" aria-labelledby="story-h">
-  <figure class="story__img" data-reveal>
-    <img src="img/hero.jpg" width="1800" height="1200" loading="lazy" style="object-position: 14% 18%" alt="Pizza Peperoni Picante z bliska: plastry pikantnego salami na mozzarelli, przypieczony brzeg">
-  </figure>
-  <div class="story__txt">
-    <p class="eyebrow">O nas</p>
-    <h2 id="story-h" class="h2">Pizza, po której <em>dzień jest lepszy</em></h2>
-    <span class="orn story__orn" aria-hidden="true"><i></i></span>
-    <p class="story__p">Każdą pizzę pieczemy na mozzarelli fior&nbsp;di&nbsp;latte, z&nbsp;lekkim ciastem i&nbsp;chrupiącym, przypieczonym brzegiem. Dziewięć smaków, jeden rozmiar: 32&nbsp;cm.</p>
-    <blockquote class="story__quote">
-      <p>Nasza pizza to mistrzostwo lekkości i&nbsp;chrupkości.</p>
-      <footer>Have a nice pizza</footer>
-    </blockquote>
+<!-- ZAMÓW: dwie drogi, online albo telefon -->
+<section class="band" id="zamow" aria-labelledby="band-h">
+  <div class="band__box" data-reveal>
+    <svg class="band__seal" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="p-band__seal" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
+        <circle cx="100" cy="100" r="97" class="seal__bg"/>
+        <circle cx="100" cy="100" r="88" class="seal__rim"/>
+        <g class="seal__ring"><text class="seal__txt"><textPath href="#p-band__seal">HAVE A NICE PIZZA · BIELANY · WARSZAWA · </textPath></text></g>
+        <use href="#i-pizza" x="70" y="70" width="60" height="60" class="seal__mark"/>
+      </svg>
+    <h2 id="band-h" class="h2 band__h">Zamów <em>pizzę na dziś</em></h2>
+    <p class="band__lead">Z&nbsp;dostawą albo na wynos, codziennie od 12:00 do 22:00.</p>
+    <div class="band__btns">
+      <a class="btn btn--tomato" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Zamów online <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--line" href="tel:+48503166866"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> 503 166 866</a>
+    </div>
   </div>
 </section>
 
@@ -298,12 +268,11 @@
     </div>
     <nav class="foot__col" aria-label="Na stronie">
       <p class="foot__h">Na stronie</p>
-      <a href="#menu">Menu</a><a href="#zamow">Zamów</a><a href="#historia">O nas</a><a href="#kontakt">Kontakt</a>
+      <a href="#dlaczego">O nas</a><a href="#menu">Menu</a><a href="#zamow">Zamów</a><a href="#kontakt">Kontakt</a>
     </nav>
     <nav class="foot__col" aria-label="Zamów i obserwuj">
       <p class="foot__h">Zamów i obserwuj</p>
       <a href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Pyszne.pl</a>
-      <a href="https://glovoapp.com/pl/pl/warszawa/have-a-nice-pizza-waw" target="_blank" rel="noopener">Glovo</a>
       <a href="https://www.facebook.com/p/Have-a-nice-pizza-61584303032797/" target="_blank" rel="noopener">Facebook</a>
     </nav>
     <address class="foot__col">

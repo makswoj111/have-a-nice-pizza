@@ -464,3 +464,26 @@ body { font-weight: 400; }
   .item__name { font-size: 22px; }
   .hours div { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* ==================================================================
+   ZAMÓW (prostszy): nagłówek, jedno zdanie, dwa przyciski
+   ================================================================== */
+.band { padding: 40px var(--gut) 112px; }
+.band__box { display: grid; justify-items: center; gap: 16px; max-width: 880px; padding: 88px 40px 56px; text-align: center; grid-template-columns: none; }
+.band__h { font-size: clamp(40px, 4.6vw, 64px); }
+.band__lead { color: var(--cream-2); font-size: 17px; line-height: 28px; }
+.band__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 16px; grid-template-columns: none; grid-column: auto; }
+.band__btns .btn { min-width: 220px; }
+.band__btns .btn--line { font-variant-numeric: lining-nums tabular-nums !important; letter-spacing: .1em; }
+.menu { padding-bottom: 48px; }
+.menu__foot { margin-top: 0; }
+@media (max-width: 760px) {
+  .band__box { padding: 72px 24px 32px; }
+  .band__btns { flex-direction: column; width: 100%; }
+  .band__btns .btn { width: 100%; }
+}
+
+/* GALERIA: jaśniejsze zdjęcia i cienkie odstępy między nimi */
+.mosaic { gap: 6px; padding: 0 var(--gut); max-width: calc(var(--max) + 2 * var(--gut)); margin: 0 auto; }
+.shot { border-radius: var(--r-sm); }
+.shot img { filter: brightness(.95); }
