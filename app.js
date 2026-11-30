@@ -41,8 +41,8 @@
   if (reduced || !pizza || pizza.complete) start();
   else { pizza.addEventListener("load", start, { once: true }); setTimeout(start, 900); }
 
-  /* ---------- Nagłówek: kremowy po zjechaniu z hero; pasek kciuka; strzałka ---------- */
-  const top = $(".top"), bar = $(".thumbbar"), cue = $(".scrollcue");
+  /* ---------- Nagłówek: kremowy po zjechaniu z hero; pasek kciuka ---------- */
+  const top = $(".top"), bar = $(".thumbbar");
   // nagłówek staje się kremowy, gdy dół hero minie górę ekranu
   const heroEndSentinel = document.createElement("div");
   heroEndSentinel.style.cssText = "position:absolute;left:0;bottom:72px;width:1px;height:1px;pointer-events:none";
@@ -52,7 +52,6 @@
     top.classList.toggle("is-solid", past);
     bar && bar.classList.toggle("is-on", past);
   }).observe(heroEndSentinel);
-  addEventListener("scroll", () => cue && cue.classList.add("is-gone"), { once: true, passive: true });
   // pierwszy ruch nad hero: nagłówek dostaje ciemne tło
   const moved = document.createElement("div");
   moved.style.cssText = "position:absolute;left:0;top:24px;width:1px;height:1px;pointer-events:none";
@@ -61,19 +60,6 @@
   // pasek kategorii menu przykleja się dokładnie pod nagłówkiem
   const setTopH = () => document.documentElement.style.setProperty("--top-h", top.offsetHeight + "px");
   new ResizeObserver(setTopH).observe(top);
-
-  /* ---------- Paralaksa hero: pizza wolniej niż treść, tekst lekko gaśnie ---------- */
-  const visual = $("[data-parallax]"), copy = $("[data-fade]");
-  if (!reduced && visual && matchMedia("(min-width: 761px)").matches) {
-    let ticking = false;
-    const update = () => {
-      ticking = false;
-      const h = hero.offsetHeight, y = Math.min(scrollY, h);
-      visual.style.transform = `translate3d(0, ${(y * 0.15).toFixed(1)}px, 0)`;
-      copy.style.opacity = String(1 - Math.min(y / (h * 0.9), 1) * 0.6);
-    };
-    addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  }
 
   /* ---------- Hasło: słowa zapalają się po kolei, gdy przekraczają linię ---------- */
   const tag = $("[data-words]");

@@ -79,76 +79,39 @@
 
 <main>
 
-<!-- HERO: zdjęcie pizz z góry na całym tle, tekst z lewej -->
+<!-- HERO: zdjęcie pizz na całym tle, logo i hasło na środku -->
 <section class="hero" id="hero" aria-labelledby="hero-h">
-  <div class="hero__bg" data-parallax>
-    <!-- [DO UZUPEŁNIENIA] wideo 6–10 s (WebM + MP4, < 2,5 MB); do tego czasu zdjęcie jako obraz zastępczy -->
+  <div class="hero__bg">
     <img src="img/hero.jpg" width="1800" height="1200" fetchpriority="high" alt="Sześć pizz z Have a nice pizza z góry na drewnianych deskach: na środku Pollo z pesto, obok Cotto, Ventricina, Peperoni Picante i Salami">
   </div>
   <div class="hero__in">
-    <div class="hero__copy" data-fade>
-      <p class="hero__kicker">Pizzeria na Bielanach</p>
-      <h1 id="hero-h" class="hero__h">
-        <span class="line"><span>32 centymetry</span></span>
-        <span class="line"><span><em>dobrego dnia.</em></span></span>
-      </h1>
-      <p class="hero__sub">Pizza na mozzarelli fior&nbsp;di&nbsp;latte, z&nbsp;chrupiącym, przypieczonym brzegiem. Codziennie od 12:00 do 22:00 przy Szekspira&nbsp;1.</p>
-      <div class="hero__cta">
-        <a class="btn btn--tomato" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Zamów online <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--line" href="#menu">Zobacz menu</a>
-        <a class="btn btn--line hero__call" href="tel:+48503166866"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Zadzwoń</a>
-      </div>
-      <div class="hero__meta">
-        <p class="status" data-status><span class="status__dot" aria-hidden="true"></span><span class="status__txt">Codziennie 12:00–22:00</span></p>
-        <a class="proof" href="https://maps.app.goo.gl/rvYj9TdamNg7CyRe9" target="_blank" rel="noopener" aria-label="Ocena 4,9 na 5 w Google, 753 opinie">
-          <span><b>4,9</b> / 5 · 753 opinie w Google</span>
-        </a>
-      </div>
-    </div>
+    <svg class="hero__mark" aria-hidden="true"><use href="#i-pizza"/></svg>
+    <h1 id="hero-h" class="hero__h">Have <em>a nice pizza</em></h1>
+    <p class="hero__tag">Pizzeria na Bielanach</p>
+    <span class="orn hero__orn" aria-hidden="true"><i></i></span>
+    <a class="btn btn--hero" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Zamów online</a>
   </div>
-  <!-- okrągły wskaźnik przewijania z obracającym się napisem -->
-  <a class="scrollcue" href="#dlaczego" aria-label="Przewiń do dalszej części strony">
-    <svg class="cue__seal" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="p-cue__seal" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
-        <circle cx="100" cy="100" r="97" class="seal__bg"/>
-        <circle cx="100" cy="100" r="88" class="seal__rim"/>
-        <g class="seal__ring"><text class="seal__txt"><textPath href="#p-cue__seal">HAVE A NICE PIZZA · BIELANY · WARSZAWA · </textPath></text></g>
-        <use href="#i-pizza" x="70" y="70" width="60" height="60" class="seal__mark"/>
-      </svg>
-    <svg class="cue__arrow" aria-hidden="true"><use href="#i-down"/></svg>
-  </a>
+  <p class="hero__meta">ul. Szekspira 1 · Bielany · codziennie 12:00–22:00</p>
 </section>
 
-<!-- WPROWADZENIE + TRZY DROGI: na przyciemnionym zdjęciu -->
+<!-- O LOKALU: tekst z lewej, zdjęcie lokalu z prawej -->
 <section class="intro" id="dlaczego" aria-labelledby="intro-h">
-  <div class="intro__bg" aria-hidden="true"><img src="img/lokal-noca.jpg" width="1600" height="899" loading="lazy" alt=""></div>
-  <header class="intro__head" data-reveal>
-    <span class="orn" aria-hidden="true"><i></i></span>
-    <p class="intro__kicker">Pizzeria</p>
-    <h2 id="intro-h" class="h2">Have <em>a nice pizza</em></h2>
-    <p class="intro__tag">Smakuj życie z uśmiechem</p>
-    <p class="intro__lead">Pizza 32&nbsp;cm na mozzarelli fior&nbsp;di&nbsp;latte, dziewięć smaków od 34&nbsp;zł. Codziennie od 12:00 do 22:00 przy Szekspira&nbsp;1: z&nbsp;dostawą, na wynos albo na miejscu.</p>
-  </header>
-  <ul class="intro__cols">
-    <li class="intro__col" data-reveal>
-      <span class="orn" aria-hidden="true"><i></i></span>
-      <h3 class="intro__h3">Menu</h3>
-      <p class="intro__sub">9 pizz, każda 32&nbsp;cm</p>
-      <a class="pill" href="#menu">Zobacz menu</a>
-    </li>
-    <li class="intro__col" data-reveal>
-      <span class="orn" aria-hidden="true"><i></i></span>
-      <h3 class="intro__h3">Zamów online</h3>
-      <p class="intro__sub">Pyszne.pl albo Glovo</p>
-      <a class="pill" href="#zamow">Wybierz sposób</a>
-    </li>
-    <li class="intro__col" data-reveal>
-      <span class="orn" aria-hidden="true"><i></i></span>
-      <h3 class="intro__h3">Odwiedź nas</h3>
-      <p class="intro__sub">Szekspira 1, Bielany</p>
-      <a class="pill" href="#kontakt">Jak dojechać</a>
-    </li>
-  </ul>
+  <div class="intro__grid">
+    <div class="intro__txt" data-reveal>
+      <p class="eyebrow">Pizzeria</p>
+      <h2 id="intro-h" class="h2">Smakuj życie <em>z uśmiechem</em></h2>
+      <span class="orn intro__orn" aria-hidden="true"><i></i></span>
+      <p>Have a nice pizza to pizzeria przy Szekspira&nbsp;1 na Bielanach. Pieczemy pizzę 32&nbsp;cm na mozzarelli fior&nbsp;di&nbsp;latte, z&nbsp;chrupiącym, przypieczonym brzegiem. W karcie jest dziewięć smaków, od 34&nbsp;zł.</p>
+      <p>Otwieramy codziennie od 12:00 do 22:00. Zjesz u&nbsp;nas na miejscu, weźmiesz na wynos albo zamówisz z&nbsp;dostawą.</p>
+      <div class="intro__links">
+        <a class="pill" href="#menu">Zobacz menu</a>
+        <a class="intro__link" href="#kontakt">Jak dojechać</a>
+      </div>
+    </div>
+    <figure class="intro__img" data-reveal>
+      <img src="img/lokal-noca.jpg" width="1600" height="899" loading="lazy" alt="Pizzeria Have a nice pizza wieczorem: neon z nazwą nad wejściem, parasole i stoliki przed lokalem">
+    </figure>
+  </div>
 </section>
 
 <!-- ZAMÓW: pas w ramce z pieczęcią na górnej krawędzi -->
