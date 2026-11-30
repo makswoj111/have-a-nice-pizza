@@ -46,19 +46,19 @@ em { font-style: italic; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
 /* nagłówki: cienki Fraunces, dwa tony jak w inspiracji (krem + złoto kursywą) */
-.h2 { font: 300 clamp(36px, 5vw, 72px)/1.02 var(--f-head); font-variation-settings: "opsz" 144, "SOFT" 30; letter-spacing: -.02em; }
-.h2 em { font-weight: 300; color: var(--gold); font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; }
-.eyebrow { margin-bottom: 16px; font: 600 12px/16px var(--f-text); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.h2 { font: 500 clamp(36px, 5vw, 72px)/1.02 var(--f-head); letter-spacing: -.02em; }
+.h2 em { font-weight: 500; color: var(--gold); }
+.eyebrow { margin-bottom: 16px; font: 500 12px/16px var(--f-text); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
 .todo { margin-top: 24px; padding: 12px 16px; border-radius: var(--r-sm); border: 1px dashed rgba(227, 169, 60, .5); font: 500 14px/20px var(--f-text); color: var(--gold); background: rgba(227, 169, 60, .06); }
 
 /* ---------------- przyciski ---------------- */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 24px; border: 1.5px solid transparent; border-radius: var(--r-full); font: 600 16px/24px var(--f-text); text-decoration: none; cursor: pointer; transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 160ms var(--ease-out); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 24px; border: 1.5px solid transparent; border-radius: var(--r-full); font: 500 16px/24px var(--f-text); text-decoration: none; cursor: pointer; transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 160ms var(--ease-out); }
 .btn:active, .pill:active { transform: scale(.97); }
 .btn--tomato { background: var(--tomato); color: #fff; }
 .btn--coal { background: var(--coal-2); color: var(--cream); }
 .btn--line { border-color: rgba(245, 239, 230, .45); color: var(--cream); }
 /* pastylka w szampańskim beżu, jak przyciski w inspiracji */
-.pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 24px; border-radius: var(--r-full); background: var(--champagne); color: var(--stone); font: 600 13px/20px var(--f-text); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; transition: background-color 200ms ease, transform 160ms var(--ease-out); }
+.pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 24px; border-radius: var(--r-full); background: var(--champagne); color: var(--stone); font: 500 13px/20px var(--f-text); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; transition: background-color 200ms ease, transform 160ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) {
   .btn--tomato:hover { background: var(--tomato-d); }
   .btn--line:hover { border-color: var(--cream); background: rgba(245, 239, 230, .08); }
@@ -76,13 +76,13 @@ em { font-style: italic; }
 .top__phone .i { color: var(--gold); }
 .top__brand { grid-area: brand; display: grid; justify-items: center; gap: 4px; text-decoration: none; text-align: center; }
 .top__mark { width: 36px; height: 36px; color: var(--gold); transition: width 300ms var(--ease), height 300ms var(--ease); }
-.top__name { font: 400 24px/28px var(--f-head); letter-spacing: -.01em; }
-.top__name em { color: var(--gold); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.top__name { font: 500 24px/28px var(--f-head); letter-spacing: -.01em; }
+.top__name em { color: var(--gold); }
 .top.is-moved .top__mark, .top.is-solid .top__mark { width: 0; height: 0; }
-.top__cta { grid-area: cta; justify-self: end; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 24px; border: 1.5px solid var(--champagne); border-radius: var(--r-full); font: 600 13px/20px var(--f-text); letter-spacing: .14em; text-transform: uppercase; color: var(--champagne); text-decoration: none; transition: background-color 200ms ease, color 200ms ease; }
+.top__cta { grid-area: cta; justify-self: end; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 24px; border: 1.5px solid var(--champagne); border-radius: var(--r-full); font: 500 13px/20px var(--f-text); letter-spacing: .14em; text-transform: uppercase; color: var(--champagne); text-decoration: none; transition: background-color 200ms ease, color 200ms ease; }
 @media (hover: hover) and (pointer: fine) { .top__cta:hover { background: var(--champagne); color: var(--stone); } }
 .top__nav { grid-area: nav; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 40px; }
-.top__nav a { position: relative; padding: 8px 0; font: 600 12px/16px var(--f-text); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--cream); }
+.top__nav a { position: relative; padding: 8px 0; font: 500 12px/16px var(--f-text); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--cream); }
 .top__nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 1.5px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 250ms var(--ease-out); }
 .top__nav a.is-current::after { transform: scaleX(1); }
 @media (hover: hover) and (pointer: fine) { .top__nav a:hover::after { transform: scaleX(1); } }
@@ -98,7 +98,7 @@ em { font-style: italic; }
 /* pieczęć: używana jako wskaźnik przewijania i na pasie zamówień */
 .seal__bg { fill: var(--stone); }
 .seal__rim { fill: none; stroke: var(--gold); stroke-width: 1.5; }
-.seal__txt { font: 600 14px var(--f-text); letter-spacing: .26em; fill: var(--champagne); }
+.seal__txt { font: 500 14px var(--f-text); letter-spacing: .26em; fill: var(--champagne); }
 .seal__ring { transform-origin: 100px 100px; }
 .seal__mark { color: var(--gold); }
 @media (prefers-reduced-motion: no-preference) {
@@ -117,10 +117,10 @@ em { font-style: italic; }
 .band__seal .seal__txt { fill: var(--cream); font-size: 13px; }
 .band__seal .seal__mark { color: var(--cream); }
 .band__title { text-align: right; }
-.band__title h2 { font: 300 clamp(36px, 4vw, 48px)/1 var(--f-head); }
-.band__title p { margin-top: 8px; font: 300 clamp(20px, 2vw, 24px)/1.2 var(--f-head); font-style: italic; color: var(--gold); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.band__title h2 { font: 500 clamp(36px, 4vw, 48px)/1 var(--f-head); }
+.band__title p { margin-top: 8px; font: 500 clamp(20px, 2vw, 24px)/1.2 var(--f-head); font-style: italic; color: var(--gold); }
 .band__q { color: var(--cream-2); }
-.band__tel { display: inline-block; margin-top: 8px; font: 400 clamp(30px, 3vw, 36px)/1.2 var(--f-head); color: var(--champagne); text-decoration: none; font-variant-numeric: tabular-nums; }
+.band__tel { display: inline-block; margin-top: 8px; font: 500 clamp(30px, 3vw, 36px)/1.2 var(--f-head); color: var(--champagne); text-decoration: none; font-variant-numeric: tabular-nums; }
 .band__hours { margin-top: 4px; font-size: 14px; line-height: 20px; color: var(--cream-3); }
 .band__btns { display: grid; gap: 12px; }
 
@@ -128,7 +128,7 @@ em { font-style: italic; }
    HASŁO: słowa zapalają się po kolei
    ================================================================== */
 .tagline { padding: 64px var(--gut) 96px; display: flex; justify-content: center; }
-.tagline__txt { max-width: 18ch; text-align: center; font: 300 clamp(36px, 5.2vw, 72px)/1.08 var(--f-head); letter-spacing: -.02em; text-wrap: balance; color: var(--cream); }
+.tagline__txt { max-width: 18ch; text-align: center; font: 500 clamp(36px, 5.2vw, 72px)/1.08 var(--f-head); letter-spacing: -.02em; text-wrap: balance; color: var(--cream); }
 .js .tagline__txt .w { color: rgba(245, 239, 230, .2); transition: color 600ms cubic-bezier(0.32, 0.72, 0, 1); }
 .js .tagline__txt .w.is-on { color: var(--cream); }
 .js .tagline__txt .w.is-on.w--hot { color: var(--gold); font-style: italic; }
@@ -142,20 +142,20 @@ em { font-style: italic; }
 .menu__lead { color: var(--cream-2); }
 .menu__cats { position: sticky; top: var(--top-h, 64px); z-index: 50; display: flex; justify-content: center; gap: 8px; overflow-x: auto; margin: 0 calc(var(--gut) * -1) 48px; padding: 12px var(--gut); background: var(--stone); box-shadow: 0 1px 0 var(--line); scrollbar-width: none; }
 .menu__cats::-webkit-scrollbar { display: none; }
-.menu__cats a { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: var(--r-full); border: 1.5px solid var(--line); font: 600 13px/20px var(--f-text); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--cream-2); transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.menu__cats a { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: var(--r-full); border: 1.5px solid var(--line); font: 500 13px/20px var(--f-text); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--cream-2); transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
 .menu__cats a span { opacity: .6; }
 .menu__cats a.is-active { background: var(--champagne); border-color: var(--champagne); color: var(--stone); }
 .menu__group { margin-bottom: 64px; }
-.menu__h3 { margin-bottom: 24px; text-align: center; font: 300 clamp(24px, 2.4vw, 30px)/1.2 var(--f-head); font-style: italic; font-variation-settings: "SOFT" 100, "WONK" 1; color: var(--gold); }
+.menu__h3 { margin-bottom: 24px; text-align: center; font: 500 clamp(24px, 2.4vw, 30px)/1.2 var(--f-head); font-style: italic; color: var(--gold); }
 .menu__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-bottom: 48px; }
 .dish { position: relative; display: grid; gap: 16px; align-content: start; text-align: center; justify-items: center; }
 .dish__img { margin: 0; width: 100%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--coal-2); box-shadow: 0 0 0 1px rgba(232, 207, 164, .3), 0 0 0 10px rgba(20, 18, 16, 1), 0 0 0 11px rgba(232, 207, 164, .18); }
 .dish__img img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); transition: transform 300ms var(--ease-out); }
 .dish__body { display: grid; justify-items: center; gap: 4px; }
-.dish__name { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; font: 400 24px/32px var(--f-head); }
+.dish__name { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; font: 500 24px/32px var(--f-head); }
 .dish__desc { max-width: 30ch; color: var(--cream-2); }
-.dish__price { font: 400 24px/32px var(--f-head); color: var(--champagne); font-variant-numeric: tabular-nums; }
-.dish__add { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 24px; border-radius: var(--r-full); background: var(--tomato); color: #fff; font: 600 14px/20px var(--f-text); text-decoration: none; }
+.dish__price { font: 500 24px/32px var(--f-head); color: var(--champagne); font-variant-numeric: tabular-nums; }
+.dish__add { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 24px; border-radius: var(--r-full); background: var(--tomato); color: #fff; font: 500 14px/20px var(--f-text); text-decoration: none; }
 @media (hover: hover) and (pointer: fine) {
   .dish__add { opacity: 0; transform: translateY(8px); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), background-color 200ms ease; }
   .dish:hover .dish__add, .dish__add:focus-visible { opacity: 1; transform: none; }
@@ -166,16 +166,16 @@ em { font-style: italic; }
 .menu__list--short { max-width: 640px; margin: 0 auto; grid-template-columns: 1fr; }
 .row { position: relative; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .row__top { display: flex; align-items: baseline; gap: 12px; }
-.row__name { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 400 20px/28px var(--f-head); }
+.row__name { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 500 20px/28px var(--f-head); }
 .row__lead { flex: 1; min-width: 16px; border-bottom: 2px dotted rgba(232, 207, 164, .3); transform: translateY(-6px); }
-.row__price { font: 400 20px/28px var(--f-head); color: var(--champagne); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.row__price { font: 500 20px/28px var(--f-head); color: var(--champagne); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .row__desc { margin-top: 4px; max-width: 46ch; color: var(--cream-2); }
-.row__add { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font: 600 14px/20px var(--f-text); color: var(--gold); text-decoration: none; }
+.row__add { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font: 500 14px/20px var(--f-text); color: var(--gold); text-decoration: none; }
 @media (hover: hover) and (pointer: fine) {
   .row__add { position: absolute; right: 0; bottom: 12px; min-height: 32px; margin: 0; padding: 4px 12px; border-radius: var(--r-full); background: var(--tomato); color: #fff; opacity: 0; transition: opacity 200ms var(--ease-out); }
   .row:hover .row__add, .row__add:focus-visible { opacity: 1; }
 }
-.tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--r-full); border: 1px solid rgba(232, 207, 164, .4); font: 600 11px/16px var(--f-text); letter-spacing: .08em; text-transform: uppercase; color: var(--champagne); }
+.tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--r-full); border: 1px solid rgba(232, 207, 164, .4); font: 500 11px/16px var(--f-text); letter-spacing: .08em; text-transform: uppercase; color: var(--champagne); }
 .tag .i { width: 14px; height: 14px; }
 .tag--hot { border-color: rgba(232, 92, 64, .55); color: #F08A6E; }
 .tag--veg { border-color: rgba(127, 163, 106, .55); color: #A9C895; }
@@ -190,8 +190,8 @@ em { font-style: italic; }
 .story__txt { display: grid; gap: 24px; }
 .story__txt .eyebrow { margin-bottom: 0; }
 .story__quote { position: relative; margin: 0; padding-left: 40px; }
-.story__quote::before { content: "„"; position: absolute; left: 0; top: -16px; font: 700 64px/1 var(--f-head); color: var(--gold); }
-.story__quote p { font: 300 clamp(20px, 2vw, 24px)/1.4 var(--f-head); font-style: italic; font-variation-settings: "SOFT" 100, "WONK" 1; }
+.story__quote::before { content: "„"; position: absolute; left: 0; top: -16px; font: 600 64px/1 var(--f-head); color: var(--gold); }
+.story__quote p { font: 500 clamp(20px, 2vw, 24px)/1.4 var(--f-head); font-style: italic; }
 .story__quote footer { margin-top: 12px; font: 500 14px/20px var(--f-text); color: var(--cream-3); }
 
 /* ==================================================================
@@ -201,7 +201,7 @@ em { font-style: italic; }
 .reviews__h { max-width: var(--max); margin: 0 auto 48px; }
 .reviews__stats { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 .stat { display: grid; justify-items: center; gap: 12px; align-content: start; padding: 32px 0; border-top: 1px solid var(--line); text-decoration: none; }
-.stat__num { font: 300 clamp(72px, 10vw, 128px)/1 var(--f-head); letter-spacing: -.04em; color: var(--champagne); font-variant-numeric: tabular-nums; }
+.stat__num { font: 500 clamp(72px, 10vw, 128px)/1 var(--f-head); letter-spacing: -.04em; color: var(--champagne); font-variant-numeric: tabular-nums; }
 .stat__stars { display: inline-flex; gap: 4px; color: var(--gold); }
 .stat__stars .i { width: 24px; height: 24px; }
 .stat__cap { display: inline-flex; align-items: center; gap: 8px; font: 500 16px/24px var(--f-text); color: var(--cream-2); }
@@ -247,13 +247,13 @@ em { font-style: italic; }
 .foot { padding: 64px var(--gut) 40px; background: #0E0D0B; }
 .foot__grid { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
 .foot__mark { width: 40px; height: 40px; color: var(--gold); margin-bottom: 12px; }
-.foot__name { font: 400 24px/32px var(--f-head); }
-.foot__name em { color: var(--gold); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.foot__name { font: 500 24px/32px var(--f-head); }
+.foot__name em { color: var(--gold); }
 .foot__brand p:last-child { margin-top: 8px; color: var(--cream-3); }
 .foot__col { display: grid; align-content: start; gap: 8px; font-style: normal; font-size: 14px; line-height: 20px; color: var(--cream-2); }
 .foot__col a { text-decoration: none; }
 @media (hover: hover) and (pointer: fine) { .foot__col a:hover { color: var(--gold); } }
-.foot__h { margin-bottom: 4px; font: 400 18px/28px var(--f-head); color: var(--champagne); }
+.foot__h { margin-bottom: 4px; font: 500 18px/28px var(--f-head); color: var(--champagne); }
 .foot__row { max-width: var(--max); margin: 24px auto 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 13px; line-height: 20px; color: var(--cream-3); }
 
 /* ---------------- pasek dla kciuka (telefon) ---------------- */
@@ -317,7 +317,7 @@ em { font-style: italic; }
    WERSJA 3: Cormorant Garamond + Jost, bez ikonek, złote ozdobniki
    Cormorant ma niską linię x, więc nagłówki są większe i mocniejsze.
    ================================================================== */
-body { font-weight: 400; letter-spacing: .005em; }
+body { font-weight: 400; }
 .h2 { font: 500 clamp(40px, 5.6vw, 80px)/1 var(--f-head); letter-spacing: -.01em; }
 .h2 em { font-weight: 500; }
 .btn { font: 500 15px/24px var(--f-text); letter-spacing: .06em; text-transform: uppercase; }
@@ -331,7 +331,7 @@ body { font-weight: 400; letter-spacing: .005em; }
 .menu__h3 { font: 500 italic clamp(28px, 2.8vw, 36px)/1.2 var(--f-head); }
 .dish__name, .dish__price { font: 600 28px/32px var(--f-head); }
 .row__name, .row__price { font: 600 23px/28px var(--f-head); }
-.dish__desc, .row__desc { font-weight: 300; }
+.dish__desc, .row__desc { font-weight: 400; }
 .story__quote p { font: 500 italic clamp(24px, 2.4vw, 30px)/1.35 var(--f-head); }
 .story__quote::before { font: 600 80px/1 var(--f-head); top: -24px; }
 .stat__num { font: 500 clamp(80px, 11vw, 144px)/1 var(--f-head); letter-spacing: -.02em; }
@@ -351,8 +351,6 @@ body { font-weight: 400; letter-spacing: .005em; }
 .tag { padding: 2px 10px; letter-spacing: .12em; }
 
 /* cyfry wysokie (Cormorant domyślnie ma nautyczne), ceny i telefon w równych kolumnach */
-body { font-variant-numeric: lining-nums; }
-.dish__price, .row__price, .band__tel, .stat__num { font-variant-numeric: lining-nums tabular-nums; }
 
 /* ==================================================================
    HERO (prostszy): zdjęcie na całym tle, wszystko na środku
@@ -392,7 +390,7 @@ body { font-variant-numeric: lining-nums; }
 .intro__grid { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 72px; align-items: center; }
 .intro__txt { display: grid; justify-items: start; gap: 16px; }
 .intro__txt .eyebrow { margin-bottom: 0; }
-.intro__txt > p:not(.eyebrow) { max-width: 52ch; color: var(--cream-2); font-weight: 300; font-size: 17px; line-height: 28px; }
+.intro__txt > p:not(.eyebrow) { max-width: 52ch; color: var(--cream-2); font-weight: 400; font-size: 17px; line-height: 28px; }
 .intro__orn { margin: 4px 0 8px; }
 .intro__orn::before { display: none; }
 .intro__links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 16px; }
@@ -408,3 +406,16 @@ body { font-variant-numeric: lining-nums; }
   .intro { padding: 72px var(--gut); }
   .intro__grid { grid-template-columns: 1fr; gap: 40px; }
 }
+
+/* ==================================================================
+   JEDEN SYSTEM CZCIONEK
+   Cormorant Garamond 500 (kursywa 500): nagłówki, nazwy, ceny.
+   Jost 400: tekst. Jost 500 wersalikami, odstęp .14em: etykiety i przyciski.
+   ================================================================== */
+.eyebrow, .top__nav a, .top__cta, .pill, .btn, .menu__cats a, .tag, .hours dt, .intro__link { font-family: var(--f-text); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+.eyebrow, .top__nav a, .tag, .hours dt { font-size: 12px; line-height: 16px; }
+.btn, .pill, .top__cta, .menu__cats a, .intro__link { font-size: 13px; line-height: 20px; }
+.hero__meta, .top__phone { letter-spacing: .04em; }
+/* cyfry wszędzie wysokie; !important, bo skrót `font:` zeruje font-variant-numeric */
+* { font-variant-numeric: lining-nums !important; }
+.dish__price, .row__price, .band__tel, .stat__num { font-variant-numeric: lining-nums tabular-nums !important; }
