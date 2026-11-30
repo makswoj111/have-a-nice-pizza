@@ -145,77 +145,76 @@
   <p class="tagline__txt" data-words>Ciasto lekkie, brzeg chrupiący, ser, który się ciągnie. Smakuj życie z&nbsp;uśmiechem.</p>
 </section>
 
-<!-- MENU: tekst HTML, nie PDF -->
+<!-- MENU: prosta lista, dwie kolumny -->
 <section class="menu" id="menu" aria-labelledby="menu-h">
   <header class="menu__head">
     <p class="eyebrow">Karta</p>
     <h2 id="menu-h" class="h2">Dziewięć pizz, <em>każda 32&nbsp;cm</em></h2>
-    <p class="menu__lead">Ceny jak w zamówieniach online na Pyszne.pl. Przy ladzie zapytaj o pizzę miesiąca.</p>
+    <span class="orn" aria-hidden="true"><i></i></span>
   </header>
 
-  <nav class="menu__cats" aria-label="Kategorie menu">
-    <a href="#na-pomidorach" data-cat>Na pomidorach <span>7</span></a>
-    <a href="#na-bialym" data-cat>Na białym sosie <span>2</span></a>
-    <a href="#napoje" data-cat>Napoje <span>2</span></a>
-  </nav>
-
-  <div class="menu__group" id="na-pomidorach">
-    <h3 class="menu__h3">Na sosie pomidorowym</h3>
-    <div class="menu__grid">
-      <article class="dish dish--photo" data-reveal>
-        <figure class="dish__img"><img src="img/pizza-pollo.jpg" width="800" height="800" loading="lazy" alt="Pizza Pollo z góry: kurczak, suszone pomidory i pesto"></figure>
-        <div class="dish__body">
-          <h4 class="dish__name">Pollo <span class="tag">polecana</span></h4>
-          <p class="dish__desc">grillowany kurczak, pomidory suszone, pesto bazyliowe</p>
-          <p class="dish__price">49 zł</p>
-        </div>
-        <a class="dish__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Pollo na Pyszne.pl">Zamów</a>
-      </article>
-      <article class="dish dish--photo" data-reveal>
-        <figure class="dish__img"><img src="img/pizza-cotto.jpg" width="800" height="800" loading="lazy" alt="Pizza Cotto z bliska: szynka, pieczarki i oliwki kalamata"></figure>
-        <div class="dish__body">
-          <h4 class="dish__name">Cotto <span class="tag">polecana</span></h4>
-          <p class="dish__desc">szynka cotto, oliwki kalamata, pieczarki</p>
-          <p class="dish__price">51 zł</p>
-        </div>
-        <a class="dish__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Cotto na Pyszne.pl">Zamów</a>
-      </article>
-      <article class="dish dish--photo" data-reveal>
-        <figure class="dish__img"><img src="img/pizza-ventricina-google.jpg" width="1206" height="1399" loading="lazy" alt="Ventricina z góry: plastry ventriciny, czerwona cebula i jalapeño na przypieczonym cieście"></figure>
-        <div class="dish__body">
-          <h4 class="dish__name">Ventricina <span class="tag tag--hot">ostra</span></h4>
-          <p class="dish__desc">ventricina, czerwona cebula, jalapeño</p>
-          <p class="dish__price">51 zł</p>
-        </div>
-        <a class="dish__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Ventricina na Pyszne.pl">Zamów</a>
-      </article>
+  <div class="menu__cols">
+    <div class="menu__col">
+      <h3 class="menu__h3">Na sosie pomidorowym</h3>
+      <ul class="menu__list">
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Margherita <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">34&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, świeża bazylia, parmezan</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Pollo</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, grillowany kurczak, pomidory suszone, pesto bazyliowe</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Vege Delight <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, grillowana cukinia, świeży szpinak, pieczony czosnek</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Cotto</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, szynka cotto, oliwki kalamata, pieczarki</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Peperoni Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, peperoni picante</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Ventricina <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, ventricina, czerwona cebula, jalapeño</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Salami Mellow</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
+        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, salami, grillowane papryczki padrón</p>
+      </li>
+      </ul>
     </div>
-
-    <ul class="menu__list">
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Margherita <span class="tag tag--veg">bez mięsa</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">34 zł</span></div><p class="row__desc">sos pomidorowy, mozzarella fior di latte, świeża bazylia, parmezan</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Margherita">Zamów</a></li>
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Peperoni Picante <span class="tag">polecana</span> <span class="tag tag--hot">ostra</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">51 zł</span></div><p class="row__desc">sos pomidorowy, mozzarella fior di latte, peperoni picante</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Peperoni Picante">Zamów</a></li>
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Salami Mellow <span class="tag">polecana</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">52 zł</span></div><p class="row__desc">sos pomidorowy, mozzarella fior di latte, salami, grillowane papryczki padrón</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Salami Mellow">Zamów</a></li>
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Vege Delight <span class="tag tag--veg">bez mięsa</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">49 zł</span></div><p class="row__desc">sos pomidorowy, mozzarella fior di latte, grillowana cukinia, świeży szpinak, pieczony czosnek</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Vege Delight">Zamów</a></li>
-    </ul>
+    <div class="menu__col">
+      <h3 class="menu__h3">Na białym sosie</h3>
+      <ul class="menu__list">
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Bianka</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+        <p class="item__desc">sos biały, mozzarella fior di latte, pancetta, orzechy piniowe, pesto z pietruszki</p>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Guanciale Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
+        <p class="item__desc">sos biały, mozzarella fior di latte, ’nduja, guanciale, papryczki mini pepperoncini</p>
+      </li>
+      </ul>
+      <h3 class="menu__h3">Napoje</h3>
+      <ul class="menu__list">
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Coca‑Cola 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
+      </li>
+      <li class="item">
+        <div class="item__top"><h4 class="item__name">Coca‑Cola Zero 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
+      </li>
+      </ul>
+    </div>
   </div>
 
-  <div class="menu__group" id="na-bialym">
-    <h3 class="menu__h3">Na białym sosie</h3>
-    <ul class="menu__list">
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Bianka <span class="tag">polecana</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">51 zł</span></div><p class="row__desc">sos biały, mozzarella fior di latte, pancetta, orzechy piniowe, pesto z pietruszki</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Bianka">Zamów</a></li>
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Guanciale Picante <span class="tag tag--hot">ostra</span></h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">52 zł</span></div><p class="row__desc">sos biały, mozzarella fior di latte, ’nduja, guanciale, papryczki mini pepperoncini</p><a class="row__add" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener" aria-label="Zamów pizzę Guanciale Picante">Zamów</a></li>
-    </ul>
+  <div class="menu__foot">
+    <p>Ceny jak w&nbsp;zamówieniach online. Przy ladzie zapytaj o&nbsp;pizzę miesiąca.</p>
+    <a class="btn btn--tomato" href="https://www.pyszne.pl/menu/have-a-nice-pizza" target="_blank" rel="noopener">Zamów online</a>
   </div>
-
-  <div class="menu__group" id="napoje">
-    <h3 class="menu__h3">Napoje</h3>
-    <ul class="menu__list menu__list--short">
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Coca‑Cola 0,33 l</h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">12 zł</span></div></li>
-      <li class="row" data-reveal><div class="row__top"><h4 class="row__name">Coca‑Cola Zero 0,33 l</h4><span class="row__lead" aria-hidden="true"></span><span class="row__price">12 zł</span></div></li>
-    </ul>
-  </div>
-
-  <p class="menu__legend"><span class="tag">polecana</span> wyróżniona przez lokal na Pyszne.pl <span class="tag tag--hot">ostra</span> pikantny dodatek <span class="tag tag--veg">bez mięsa</span> bez mięsa i ryb</p>
 </section>
 
 <!-- HISTORIA -->
@@ -226,11 +225,12 @@
   <div class="story__txt">
     <p class="eyebrow">O nas</p>
     <h2 id="story-h" class="h2">Pizza, po której <em>dzień jest lepszy</em></h2>
-    <blockquote class="story__quote" data-reveal>
-      <p>Nasza pizza to mistrzostwo lekkości i&nbsp;chrupkości. Smakuj życie z&nbsp;uśmiechem.</p>
-      <footer>Have a nice pizza, na profilu lokalu</footer>
+    <span class="orn story__orn" aria-hidden="true"><i></i></span>
+    <p class="story__p">Każdą pizzę pieczemy na mozzarelli fior&nbsp;di&nbsp;latte, z&nbsp;lekkim ciastem i&nbsp;chrupiącym, przypieczonym brzegiem. Dziewięć smaków, jeden rozmiar: 32&nbsp;cm.</p>
+    <blockquote class="story__quote">
+      <p>Nasza pizza to mistrzostwo lekkości i&nbsp;chrupkości.</p>
+      <footer>Have a nice pizza</footer>
     </blockquote>
-    <p class="todo">[DO UZUPEŁNIENIA: kto robi pizzę, od kiedy działa lokal przy Szekspira, skąd mąka i mozzarella, jak długo dojrzewa ciasto, w jakim piecu się piecze.]</p>
   </div>
 </section>
 
@@ -248,7 +248,6 @@
       <span class="stat__cap">poleca na Facebooku, 8 opinii <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
     </a>
   </div>
-  <p class="todo todo--light">[DO UZUPEŁNIENIA: trzy wybrane opinie gości z Google, cytowane za zgodą autorów; wtedy pojawi się tu przewijany pasek opinii.]</p>
 </section>
 
 <!-- GALERIA: masonry + podgląd -->
@@ -261,7 +260,6 @@
     <button class="shot shot--d" type="button" data-full="img/fb-cover.jpg"><img src="img/fb-cover.jpg" width="851" height="315" loading="lazy" alt="Pizza z bazylią na drewnianym stole, obok neon z nazwą Have a nice pizza"></button>
     <button class="shot shot--e" type="button" data-full="img/pizza-pollo.jpg"><img src="img/pizza-pollo.jpg" width="800" height="800" loading="lazy" alt="Pollo z pesto i suszonymi pomidorami z góry"></button>
   </div>
-  <p class="todo gallery__todo">[DO UZUPEŁNIENIA: zdjęcia wnętrza, ludzi przy pracy i pozostałych pizz.]</p>
   <dialog class="lightbox" aria-label="Powiększone zdjęcie">
     <img alt="">
     <button class="lightbox__close" type="button" aria-label="Zamknij podgląd"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
@@ -272,10 +270,10 @@
 <section class="contact" id="kontakt" aria-labelledby="contact-h">
   <div class="contact__info">
     <p class="eyebrow">Kontakt</p>
-    <h2 id="contact-h" class="h2">Szekspira 1, <em>Bielany</em></h2>
+    <h2 id="contact-h" class="h2 contact__h">Szekspira&nbsp;1 <em>Bielany</em></h2>
     <address>ul. Williama Szekspira 1, 01-913 Warszawa</address>
     <dl class="hours">
-      <div><dt>Poniedziałek–niedziela</dt><dd>12:00–22:00</dd></div>
+      <div><dt>Codziennie</dt><dd>12:00–22:00</dd></div>
       <div><dt>Telefon</dt><dd><a href="tel:+48503166866">503 166 866</a></dd></div>
       <div><dt>Jak zjesz</dt><dd>z dostawą, na wynos albo na miejscu</dd></div>
     </dl>
@@ -317,7 +315,6 @@
   </div>
   <div class="foot__row">
     <p>© 2026 Have a nice pizza</p>
-    <p>[DO UZUPEŁNIENIA: dane firmy, NIP, polityka prywatności]</p>
   </div>
 </footer>
 
