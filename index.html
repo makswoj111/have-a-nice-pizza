@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <!-- Dane lokalu dla wyszukiwarek (lokalne SEO). Ocen z Google nie wpisujemy: schema nie pozwala na oceny z cudzych serwisów. -->
   <script type="application/ld+json">
@@ -114,7 +114,7 @@
   </div>
 </section>
 
-<!-- MENU: prosta lista, dwie kolumny -->
+<!-- MENU: karta w ramce; wspólna baza pizz raz pod nagłówkiem grupy -->
 <section class="menu" id="menu" aria-labelledby="menu-h">
   <header class="menu__head">
     <p class="eyebrow">Karta</p>
@@ -122,61 +122,73 @@
     <span class="orn" aria-hidden="true"><i></i></span>
   </header>
 
-  <div class="menu__cols">
+  <div class="menu__card" data-reveal>
     <div class="menu__col">
-      <h3 class="menu__h3">Na sosie pomidorowym</h3>
-      <ul class="menu__list">
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Margherita <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">34&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, świeża bazylia, parmezan</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Pollo</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, grillowany kurczak, pomidory suszone, pesto bazyliowe</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Vege Delight <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, grillowana cukinia, świeży szpinak, pieczony czosnek</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Cotto</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, szynka cotto, oliwki kalamata, pieczarki</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Peperoni Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, peperoni picante</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Ventricina <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, ventricina, czerwona cebula, jalapeño</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Salami Mellow</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
-        <p class="item__desc">sos pomidorowy, mozzarella fior di latte, salami, grillowane papryczki padrón</p>
-      </li>
-      </ul>
+      <div class="menu__group">
+        <h3 class="menu__h3">Na sosie pomidorowym</h3>
+        <p class="menu__base">W&nbsp;każdej: sos pomidorowy i&nbsp;mozzarella fior&nbsp;di&nbsp;latte</p>
+        <ul class="menu__list">
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Margherita <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">34&nbsp;zł</span></div>
+          <p class="item__desc">świeża bazylia, parmezan</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Pollo</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
+          <p class="item__desc">grillowany kurczak, pomidory suszone, pesto bazyliowe</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Vege Delight <span class="tag tag--veg">bez mięsa</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">49&nbsp;zł</span></div>
+          <p class="item__desc">grillowana cukinia, świeży szpinak, pieczony czosnek</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Cotto</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+          <p class="item__desc">szynka cotto, oliwki kalamata, pieczarki</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Peperoni Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+          <p class="item__desc">peperoni picante</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Ventricina <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+          <p class="item__desc">ventricina, czerwona cebula, jalapeño</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Salami Mellow</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
+          <p class="item__desc">salami, grillowane papryczki padrón</p>
+        </li>
+        </ul>
+      </div>
     </div>
     <div class="menu__col">
-      <h3 class="menu__h3">Na białym sosie</h3>
-      <ul class="menu__list">
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Bianka</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
-        <p class="item__desc">sos biały, mozzarella fior di latte, pancetta, orzechy piniowe, pesto z pietruszki</p>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Guanciale Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
-        <p class="item__desc">sos biały, mozzarella fior di latte, ’nduja, guanciale, papryczki mini pepperoncini</p>
-      </li>
-      </ul>
-      <h3 class="menu__h3">Napoje</h3>
-      <ul class="menu__list">
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Coca‑Cola 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
-      </li>
-      <li class="item">
-        <div class="item__top"><h4 class="item__name">Coca‑Cola Zero 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
-      </li>
-      </ul>
+      <div class="menu__group">
+        <h3 class="menu__h3">Na białym sosie</h3>
+        <p class="menu__base">W&nbsp;każdej: sos biały i&nbsp;mozzarella fior&nbsp;di&nbsp;latte</p>
+        <ul class="menu__list">
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Bianka</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">51&nbsp;zł</span></div>
+          <p class="item__desc">pancetta, orzechy piniowe, pesto z&nbsp;pietruszki</p>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Guanciale Picante <span class="tag tag--hot">ostra</span></h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">52&nbsp;zł</span></div>
+          <p class="item__desc">’nduja, guanciale, papryczki mini pepperoncini</p>
+        </li>
+        </ul>
+      </div>
+      <div class="menu__group">
+        <h3 class="menu__h3">Napoje</h3>
+        <ul class="menu__list">
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Coca‑Cola 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
+        </li>
+        <li class="item">
+          <div class="item__top"><h4 class="item__name">Coca‑Cola Zero 0,33&nbsp;l</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">12&nbsp;zł</span></div>
+        </li>
+        </ul>
+      </div>
+      <figure class="menu__pizza">
+        <span class="menu__plate"><img src="img/pizza-pollo.jpg" width="800" height="800" loading="lazy" alt="Pizza Pollo z góry: grillowany kurczak, suszone pomidory i pesto bazyliowe"></span>
+        <figcaption>Na zdjęciu <em>Pollo</em></figcaption>
+      </figure>
     </div>
   </div>
 

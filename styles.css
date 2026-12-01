@@ -19,7 +19,7 @@
   --line: rgba(245, 239, 230, .14);
 
   --f-head: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
-  --f-text: "Jost", "Futura", "Century Gothic", "Segoe UI", sans-serif;
+  --f-text: var(--f-head); /* jeden krój na całej stronie */
 
   --gut: max(16px, env(safe-area-inset-left, 0px), 4vw);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -45,7 +45,7 @@ em { font-style: italic; }
 .skip:focus { top: 16px; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-/* nagłówki: cienki Fraunces, dwa tony jak w inspiracji (krem + złoto kursywą) */
+/* nagłówki: dwa tony (krem + złoto) */
 .h2 { font: 500 clamp(36px, 5vw, 72px)/1.02 var(--f-head); letter-spacing: -.02em; }
 .h2 em { font-weight: 500; color: var(--gold); }
 .eyebrow { margin-bottom: 16px; font: 500 12px/16px var(--f-text); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
@@ -314,7 +314,7 @@ em { font-style: italic; }
 }
 
 /* ==================================================================
-   WERSJA 3: Cormorant Garamond + Jost, bez ikonek, złote ozdobniki
+   WERSJA 3: Cormorant Garamond, bez ikonek, złote ozdobniki
    Cormorant ma niską linię x, więc nagłówki są większe i mocniejsze.
    ================================================================== */
 body { font-weight: 400; }
@@ -407,11 +407,6 @@ body { font-weight: 400; }
   .intro__grid { grid-template-columns: 1fr; gap: 40px; }
 }
 
-/* ==================================================================
-   JEDEN SYSTEM CZCIONEK
-   Cormorant Garamond 500 (kursywa 500): nagłówki, nazwy, ceny.
-   Jost 400: tekst. Jost 500 wersalikami, odstęp .14em: etykiety i przyciski.
-   ================================================================== */
 .eyebrow, .top__nav a, .top__cta, .pill, .btn, .menu__cats a, .tag, .hours dt, .intro__link { font-family: var(--f-text); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 .eyebrow, .top__nav a, .tag, .hours dt { font-size: 12px; line-height: 16px; }
 .btn, .pill, .top__cta, .menu__cats a, .intro__link { font-size: 13px; line-height: 20px; }
@@ -421,21 +416,58 @@ body { font-weight: 400; }
 .dish__price, .row__price, .band__tel, .stat__num { font-variant-numeric: lining-nums tabular-nums !important; }
 
 /* ==================================================================
-   MENU (prostsze): dwie kolumny, nazwa … cena, opis pod spodem
+   MENU: karta w podwójnej złotej ramce, dwie równe kolumny.
+   Nazwa … cena, pod spodem tylko dodatki (baza raz na grupę).
    ================================================================== */
-.menu__head { margin-bottom: 56px; }
-.menu__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 80px; max-width: 1120px; margin: 0 auto; }
-.menu .menu__h3 { margin: 0 0 8px; text-align: left; font: 500 italic 28px/36px var(--f-head); color: var(--gold); }
-.menu__col .menu__list { display: block; margin-bottom: 48px; }
-.item { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.menu__head { margin-bottom: 48px; }
+.menu__card { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 96px; max-width: 1200px; margin: 0 auto 24px; padding: 80px; border: 1px solid rgba(232, 207, 164, .45); border-radius: var(--r-sm); background: #1F1F1F; }
+.menu__card::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(232, 207, 164, .2); pointer-events: none; }
+/* cienka linia między kolumnami */
+.menu__card::after { content: ""; position: absolute; left: 50%; top: 80px; bottom: 80px; width: 1px; background: var(--line); }
+.menu__col { display: flex; flex-direction: column; min-width: 0; }
+/* lewa lista rozkłada się na całą wysokość, żeby obie kolumny kończyły się równo */
+.menu__col > .menu__group:only-child { flex: 1; display: flex; flex-direction: column; }
+.menu__col > .menu__group:only-child .menu__list { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.menu__col .menu__group { margin: 0; }
+.menu__col .menu__group + .menu__group { margin-top: 48px; }
+.menu .menu__h3 { margin: 0; text-align: left; font: 500 italic 36px/40px var(--f-head); color: var(--gold); }
+.menu__base { margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--champagne); opacity: .8; }
+.menu__col .menu__list { display: block; margin-top: 12px; }
+.item { padding: 12px 0; }
 .item__top { display: flex; align-items: baseline; gap: 12px; }
-.item__name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font: 500 24px/32px var(--f-head); }
-.item__dots { flex: 1; min-width: 24px; border-bottom: 1px dotted rgba(232, 207, 164, .35); transform: translateY(-6px); }
-.item__price { font: 600 22px/32px var(--f-head); color: var(--champagne); white-space: nowrap; }
-.item__desc { margin-top: 2px; max-width: 48ch; color: var(--cream-2); font-size: 15px; line-height: 24px; }
-.item .tag { padding: 1px 8px; font-size: 10px; line-height: 16px; }
-.menu__foot { display: grid; justify-items: center; gap: 20px; margin-top: 8px; text-align: center; color: var(--cream-3); font-size: 15px; }
+.item__name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font: 500 24px/32px var(--f-head); color: var(--cream); }
+.item__dots { flex: 1; min-width: 24px; border-bottom: 1px dotted rgba(232, 207, 164, .45); transform: translateY(-4px); }
+.item__price { font: 600 24px/32px var(--f-head); color: var(--gold); white-space: nowrap; }
+.item__desc { max-width: 44ch; color: var(--cream-2); font-size: 16px; line-height: 24px; }
+.item .tag { padding: 2px 8px; font-size: 12px; line-height: 16px; letter-spacing: .08em; }
+/* pizza przycięta po okręgu wypełnia dół prawej kolumny */
+.menu__pizza { display: flex; align-items: center; gap: 32px; margin: auto 0 0; padding: 40px 0 8px 8px; }
+.menu__plate { flex: none; width: 208px; aspect-ratio: 1; overflow: hidden; border-radius: 50%; box-shadow: 0 0 0 8px #1F1F1F, 0 0 0 9px rgba(232, 207, 164, .45); }
+.menu__plate img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14) translate(.5%, .5%); }
+.menu__pizza figcaption { font-size: 14px; line-height: 20px; color: var(--cream-2); }
+.menu__pizza em { display: block; margin-top: 4px; font: 500 italic 30px/36px var(--f-head); color: var(--gold); }
+.menu__foot { display: grid; justify-items: center; margin-top: 8px; text-align: center; color: var(--cream-2); font-size: 16px; line-height: 24px; }
 .menu__price, .item__price { font-variant-numeric: lining-nums tabular-nums !important; }
+@media (max-width: 1024px) {
+  .menu__card { gap: 0 64px; padding: 48px; }
+  .menu__card::after { top: 48px; bottom: 48px; }
+  /* wąsko: oznaczenie to sam kolorowy napis, żeby mieściło się w linii z nazwą */
+  .item .tag { padding: 0; border: 0; letter-spacing: .04em; }
+  .item__name { column-gap: 8px; }
+}
+@media (max-width: 760px) {
+  .menu__card { grid-template-columns: minmax(0, 1fr); padding: 40px 24px; }
+  .menu__card::before { inset: 8px; }
+  .menu__card::after { display: none; }
+  .menu__col + .menu__col { margin-top: 40px; }
+  .menu .menu__h3 { font-size: 30px; line-height: 36px; }
+  .item__top { justify-content: space-between; }
+  .item__dots { display: none; }
+  .item__name { font-size: 20px; line-height: 28px; }
+  .item__price { font-size: 20px; line-height: 28px; }
+  .menu__pizza { gap: 24px; }
+  .menu__plate { width: 144px; }
+}
 
 /* ==================================================================
    O NAS: nagłówek, krótki tekst, cytat z cienką złotą linią
@@ -460,8 +492,6 @@ body { font-weight: 400; }
 .hours a { text-decoration: none; border-bottom: 1px solid rgba(232, 207, 164, .5); }
 
 @media (max-width: 760px) {
-  .menu__cols { grid-template-columns: 1fr; }
-  .item__name { font-size: 22px; }
   .hours div { grid-template-columns: 1fr; gap: 2px; }
 }
 
@@ -487,3 +517,35 @@ body { font-weight: 400; }
 .mosaic { gap: 6px; padding: 0 var(--gut); max-width: calc(var(--max) + 2 * var(--gut)); margin: 0 auto; }
 .shot { border-radius: var(--r-sm); }
 .shot img { filter: brightness(.95); }
+
+/* ==================================================================
+   JEDNA CZCIONKA: Cormorant Garamond na całej stronie, bez kursywy.
+   500: nagłówki i tekst. 600: etykiety, przyciski, ceny.
+   Cormorant ma niskie litery, więc małe teksty są o stopień większe.
+   Ten blok stoi na końcu, żeby miał ostatnie słowo.
+   ================================================================== */
+body { font: 500 18px/28px var(--f-head); }
+em, .hero__tag, .band__title p, .menu__h3, .menu .menu__h3, .menu__pizza em, .story__quote p, .stat__of, .js .tagline__txt .w.is-on.w--hot { font-style: normal; }
+/* etykiety */
+.eyebrow, .top__nav a, .tag, .hours dt, .story__quote footer { font: 600 14px/20px var(--f-head); letter-spacing: .12em; text-transform: uppercase; }
+.item .tag { font-size: 14px; line-height: 16px; letter-spacing: .06em; }
+.seal__txt { font-weight: 600; }
+/* przyciski i linki */
+.btn, .pill, .top__cta, .intro__link { font: 600 16px/24px var(--f-head); letter-spacing: .1em; text-transform: uppercase; }
+.top__phone { font: 600 18px/28px var(--f-head); }
+/* tekst */
+.intro__txt > p:not(.eyebrow), .story__p, .band__lead, .contact address, .hours dd, .item__desc, .menu__foot, .stat__cap { font-weight: 500; font-size: 18px; line-height: 28px; }
+.hero__meta, .menu__base, .menu__pizza figcaption, .foot__col, .foot__row { font-weight: 500; font-size: 16px; line-height: 24px; }
+/* menu: nazwy i ceny tą samą odmianą */
+.item__name, .item__price { font-weight: 600; }
+.hours dd, .hero__meta { letter-spacing: .02em; font-kerning: none; }
+.dish__desc, .row__desc { font-weight: 500; }
+@media (max-width: 760px) {
+  .hero__meta { font-size: 16px; line-height: 24px; }
+  .btn { letter-spacing: .06em; white-space: nowrap; }
+  .thumbbar .btn { padding: 12px 16px; letter-spacing: .04em; }
+}
+@media (max-width: 360px) {
+  .thumbbar { grid-template-columns: auto minmax(0, 1fr); }
+  .thumbbar .btn { padding: 12px 8px; letter-spacing: 0; }
+}
